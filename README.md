@@ -56,7 +56,7 @@ class EmployeeAdmin(admin.ModelAdmin):
 ```
 
 ## OUTPUT
-![alt text](<../../Screenshot 2026-12-02 212819.png>)
+![alt text](output.png)
 
 ## RESULT
 Thus the program for creating vehicle service Database using ORM hss been executed successfully
