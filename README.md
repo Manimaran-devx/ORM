@@ -55,7 +55,6 @@ class EmployeeAdmin(admin.ModelAdmin):
 
 ```
 
-
 ## OUTPUT
 ![alt text](<../../Screenshot 2026-12-02 212819.png>)
 
